@@ -2,3 +2,22 @@
 https://github.com/spring-projects/spring-boot/wiki[**Home**]
 
 link:Supported-Versions[**Supported Versions**]
+## Release Notes
+link:Spring-Boot-2.4-Release-Notes[**v2.4**]
+
+link:Spring-Boot-2.3-Release-Notes[**v2.3**]
+
+link:Spring-Boot-2.2-Release-Notes[**v2.2**]
+
+## Migration Guides
+link:Spring-Boot-2.0-Migration-Guide[**v1.5 -> v2.0**]
+
+link:Spring-Boot-Config-Data-Migration-Guide[**v2.4+ Config Data**]
+
+## Help
+
+link:Spring-Boot-Configuration-Binding[**Configuration binding**]
+
+link:IDE-binding-features[**IDE binding features**]
+
+link:Building-On-Spring-Boot[**Building on Spring Boot**]
